@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wishlist</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #fff;
+  padding: 20px;
+  color: #000;
+}
+
+/* Container */
+.wrapper {
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* Breadcrumb */
+.breadcrumb {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 8px;
+}
+
+.breadcrumb a {
+  color: #9ca3af;
+  text-decoration: none;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+  color: #111827;
+}
+
+.breadcrumb span {
+  color: #9ca3af;
+}
+
+/* Title */
+h1 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 60px;
+}
+
+/* Empty State Box */
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin-top: 80px;
+}
+
+/* Icon */
+.icon {
+  width: 70px;
+  height: 70px;
+  margin-bottom: 20px;
+}
+
+/* Message */
+.empty-state p {
+  font-size: 15px;
+  color: #111827;
+  margin-bottom: 20px;
+}
+
+/* Button */
+.btn {
+  background: #0f2747;
+  color: #fff;
+  padding: 12px 26px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background: #0b1d33;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 22px;
+    margin-bottom: 40px;
+  }
+
+  .icon {
+    width: 60px;
+    height: 60px;
+  }
+
+  .empty-state p {
+    font-size: 14px;
+    padding: 0 10px;
+  }
+
+  .btn {
+    padding: 10px 20px;
+    font-size: 13px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+  <!-- Breadcrumb -->
+  <div class="breadcrumb">
+    <a href="./index.html">Home</a> / <a href="./wishlist.html">Wishlist</a> 
+  </div>
+
+  <!-- Heading -->
+  <h1>Wishlist</h1>
+
+  <!-- Empty State -->
+  <div class="empty-state">
+
+    <!-- Icon (same style as screenshot) -->
+    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="1.5">
+      <path d="M3 7l2-2h14l2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7z"/>
+      <path d="M8 11h8"/>
+    </svg>
+
+    <p>Currently, you have no product in wishlist.</p>
+
+    <a href="./index.html" class="btn">Continue Shopping</a>
+
+  </div>
+
+</div>
+
+</body>
+</html>

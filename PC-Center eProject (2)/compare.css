@@ -1,0 +1,147 @@
+/* ===== Page ===== */
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f6f7;
+  margin: 0;
+}
+
+/* Container */
+.compare-container {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 0 15px;
+}
+
+/* Title */
+.compare-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+/* Card */
+.compare-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* Header */
+.compare-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  padding: 25px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.product-img {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+}
+
+/* Delete button */
+.delete-btn {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  border: none;
+  background: #ffe5e5;
+  color: #d11a2a;
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+/* Table */
+.compare-table {
+  width: 100%;
+}
+
+/* Row */
+.row {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  border-bottom: 1px solid #eee;
+}
+
+/* Left labels */
+.label {
+  padding: 14px 18px;
+  background: #fafafa;
+  font-size: 14px;
+  color: #333;
+  border-right: 1px solid #eee;
+}
+
+/* Right values */
+.value {
+  padding: 14px 18px;
+  font-size: 14px;
+  color: #333;
+}
+
+/* Badge */
+.badge {
+  background: #d1f5dc;
+  color: #0a8a3a;
+  padding: 4px 10px;
+  font-size: 12px;
+  border-radius: 4px;
+}
+
+/* Link style
+.value.link {
+  color: #0d6efd;
+  cursor: pointer;
+} */
+
+/* Button */
+.details-btn {
+  background: #1e3a5f;
+  color: #fff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 25px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.details-btn:hover {
+  background: #162c47;
+}
+
+/* ===================== */
+/* 📱 RESPONSIVE */
+/* ===================== */
+
+@media (max-width: 768px) {
+
+  .row {
+    grid-template-columns: 1fr;
+  }
+
+  .label {
+    border-right: none;
+    background: #f3f4f6;
+    font-weight: 600;
+  }
+
+  .value {
+    padding-top: 5px;
+  }
+
+  .compare-header {
+    padding: 15px 0;
+  }
+
+  .product-img {
+    width: 70px;
+  }
+}
+
+

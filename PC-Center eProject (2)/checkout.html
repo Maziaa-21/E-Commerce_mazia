@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout</title>
+  <link rel="stylesheet" href="stylecheckout.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- LEFT SIDE -->
+  <div class="left">
+
+    <!-- Contact + Shipping -->
+    <div class="card">
+      <h2>Contact Information</h2>
+      <input placeholder="Email">
+      <input placeholder="Phone">
+
+      <h2>Shipping Address</h2>
+      <input placeholder="Full Name">
+      <input placeholder="Address">
+      <input placeholder="Address Line 2">
+
+      <div class="row">
+        <select><option>Pakistan</option></select>
+        <select><option>Sindh</option></select>
+      </div>
+
+      <select><option>Karachi</option></select>
+
+      <div class="checkbox">
+        <input type="checkbox" checked>
+        <label>Use shipping as billing</label>
+      </div>
+    </div>
+
+    <!-- Shipping -->
+    <div class="card">
+      <h2>Shipping Method</h2>
+      <div class="shipping-box">
+        <span>Standard Delivery</span>
+        <span>Rs. 500</span>
+      </div>
+    </div>
+
+    <!-- Payment -->
+    <div class="card">
+      <h2>Payment</h2>
+
+      <div class="payment-option">
+        <div class="payment-header">
+          <strong style="text-align: left;">Bank Transfer</strong>
+          <input id="radio-payment" type="radio" name="pay" checked style="align-items: end;">
+        </div>
+        <div class="payment-body">
+          Faysal Bank Limited<br>
+          Account #: XXXX
+        </div>
+      </div>
+
+      <div class="payment-option">
+        <div class="payment-header">
+          <strong>Cash on Delivery</strong><input id="radio-payment" type="radio" name="pay" checked> 
+          
+        </div>
+      </div>
+    </div>
+
+    <!-- Notes -->
+    <div class="card">
+      <h2>Additional Info</h2>
+      <textarea placeholder="Notes..."></textarea>
+    </div>
+
+  </div>
+
+  <!-- RIGHT SIDE -->
+  <div class="right sticky">
+    <div class="card">
+      <h3>Order Summary</h3>
+      <div id="products"></div>
+
+      <div class="promo">
+        <input placeholder="Promo code">
+        <button>Apply</button>
+      </div>
+
+      <div class="summary-item">
+        <span>Subtotal</span>
+        <span id="subtotal">0</span>
+      </div>
+
+      <div class="summary-item">
+        <span>Shipping</span>
+        <span>Rs. 500</span>
+      </div>
+
+      <div class="summary-item total">
+        <span>Total</span>
+        <span id="total">0</span>
+      </div>
+
+      <button class="btn">Complete Order</button>
+    </div>
+  </div>
+
+</div>
+
+<script src="checkoutscript.js" defer></script>
+<script src="cart.js" defer></script>
+</body>
+</html>

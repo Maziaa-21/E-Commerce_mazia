@@ -1,0 +1,1864 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pc-Centre</title>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./responsive.css">
+
+    <style>
+
+    *{
+    margin: 0;
+    padding: 0;
+}
+
+/* header 1st row */
+
+.header1stRow{
+    padding-left: 15vw;
+    padding-right: 15vw;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    /* width: 100%; */
+    height: 5vh;
+    background: #0C2E4D;
+    color: white;
+    align-items: center;
+    padding-top: 2vh;
+}
+.header1stRow a{
+    text-decoration: none;
+    color: white;
+}
+.extranavbar ul li{
+    display: inline;
+    height: 3vh;
+    padding: 1vh;
+    justify-content: center;
+    align-items: center;
+}
+
+/* header 2nd row */
+
+.header2ndRow .logo img{
+    height: 18vh;
+    width: 18vw;
+}
+
+/* searchBar */
+/* search container */
+.search-box{
+    display:flex;
+    width:500px;
+    background:#fff;
+    border-radius:50px;
+    overflow:hidden;
+    box-shadow:0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* input field */
+.search-box input{
+    flex:1;
+    padding:15px 20px;
+    border:none;
+    outline:none;
+    font-size:16px;
+    border-radius:50px 0 0 50px;
+}
+
+/* button */
+.search-box button{
+    background:#000; /* black button */
+    color:#fff;
+    border:none;
+    padding:0 25px;
+    cursor:pointer;
+    font-size:18px;
+    transition:0.3s;
+}
+
+/* hover effect */
+.search-box button:hover{
+    background:#222;
+}
+
+.header2ndRow{
+    background: #1B508A;
+    height: 13vh;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding-left: 10vw;
+    padding-right: 10vw;
+
+}
+.extraMaterial{
+    display: flex;
+}
+.cart a{
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.cart-count{
+    position: absolute;
+    top: -6px;
+    right: 0;
+    min-width: 22px;
+    height: 22px;
+    padding: 0 6px;
+    border-radius: 999px;
+    background: #f7b801;
+    color: #0c2e4d;
+    font-size: 12px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+}
+.extraMaterial svg{
+    height: 4vh;
+    width: 4vw;
+    color: white;
+}
+/* .header2ndRowMaterial{
+    margin-left: 10vw;
+} */
+
+/* main navbar */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+  background: #1e4c7a;
+  padding: 10px 20px;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  color: white;
+}
+
+.menu li {
+  position: relative;
+  cursor: pointer;
+}
+
+/* DROPDOWN */
+.navbar{
+  background:#1e4c7a;
+  width: 100%;
+  height: 7vh;
+  align-items: center;
+  justify-content: center;
+
+}
+
+.menu{
+  list-style:none;
+  display:flex;
+  gap:25px;
+  color:white;
+}
+
+.menu li{
+  position:relative;
+  cursor:pointer;
+  padding:5px 0;
+  margin-left: 1vw;
+}
+
+/* DROPDOWN */
+.dropdown-menu{
+  position:absolute;
+  top:100%;
+  left:0;
+  background:#e5e5e5;
+  width:10vw;
+  padding:10px 0;
+
+  display:none; /* IMPORTANT */
+}
+/* SHOW DROPDOWN */
+.dropdown:hover .dropdown-menu{
+  display:block;
+}
+
+/* ITEMS */
+.dropdown-menu li{
+  padding:5px 5px;
+  color:#333;
+}
+
+.dropdown-menu li:hover{
+  background:#f1f1f1;
+  padding-left:10px;
+}
+
+/* main */
+.container{
+    align-items: center;
+    margin-right: 20vw;
+}
+.carousel{
+    height: 60vh;
+    
+}
+/* .thirdcorosel img{
+  hight
+} */
+
+.carousel img{
+    height: 60vh;
+    border-radius: 20px;
+}
+/* .seeOffers img{
+    height: 28vh;
+    width: 20vw;
+    margin-top: -17.5vh;
+} */
+.seeOffers img{
+  height: 25vh;
+  width: 20vw;
+
+}
+.seeOfferCard{
+  border-radius:15px;
+  padding:20px;
+  position:relative;
+  overflow:hidden;
+}
+
+.seeOfferCard.top{
+  background:#a8b9d6;
+}
+
+.seeOfferCard.bottom{
+  background:#0f3ea8;
+  color:white;
+}
+
+/* CARD CONTENT */
+.seeOfferCard h3{
+  margin-bottom:5px;
+}
+
+.seeOfferCard p{
+  font-size:14px;
+  margin-bottom:15px;
+}
+
+.seeOfferCard button{
+  background:#183b5c;
+  color:white;
+  padding:10px 18px;
+  border:none;
+  border-radius:20px;
+  cursor:pointer;
+}
+.seeOfferCardMaterial{
+    background: #DDECFD;
+    height: 23vh;
+    width: 10vw;
+    border-radius:10px ;
+    font-size:12px;
+    align-items: center;
+    padding-top: 2vh;
+}
+.seeOfferCardMaterial h3{
+    font-size: 20px;
+    font-weight: bold;
+}
+.upgradeYourSetup img{
+    margin-top:  1.5vh;
+    height: 29vh;
+    width: 20vw;
+    border-radius: 20px;
+}
+/* .upgradeYourSetup {
+    margin-top: 2vh;
+    height: 29vh;
+    width: 20vw;
+    border-radius: 20px;
+  background:#0f3ea8;
+  color:white;
+  background-image: url("Gaming-Chairs-87161-241225050420_w_530_h_285.avif");
+} */
+.upgradeYourSetupMaterial{
+    
+    /* background: #DDECFD;
+    height: 23vh;
+    width: 15vw;
+    border-radius:10px ;
+    font-size:12px;
+    align-items: center;
+    padding-top: 2vh; */
+    padding-top: 8vh;
+}
+.upgradeYourSetupMaterial h3{
+    font-size: 20px;
+    color: #000;
+    font-weight: bold;
+}
+.upgradeYourSetupMaterial p{
+    font-size: 20px;
+    color: #000;
+}
+.upgradeYourSetupMaterial button{
+    background: #000000;
+    opacity: 0.8;
+    border: none;
+    border-radius: 10px;
+    height: 4vh;
+    width: 12vw;
+    color: white;
+}
+
+/* porduct list items */
+
+.productSactionCards{
+    min-height: 40vh;
+    width: 15vw;
+    background: white;
+    color: black;
+    text-align: center;
+    border-radius: 20px;
+    margin-bottom: 5vh;
+    padding: 16px 12px 18px;
+    box-shadow: 0 12px 30px rgba(12, 46, 77, 0.08);
+    border: 1px solid #e4ebf3;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.productSactionCards:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 18px 32px rgba(12, 46, 77, 0.14);
+}
+.productSactionCards img{
+    height: 20vh;
+    width: 13vw;
+    object-fit: contain;
+}
+.productSactionCards h1{
+    font-size: 25px;
+    margin-left: 1vh;
+    color: #163F6F;
+}
+.productSactionCards p{
+    margin-left: 1vh;
+    font-size: 15px;
+    min-height: 54px;
+}
+
+.productSactionCards p a {
+  text-decoration: none;
+  color: black;
+}
+
+.productSactionCards button{
+    min-height: 44px;
+    width: 14vw;
+    border:none;
+    border-radius: 20px;
+    background: #163F6F;
+    color: white;
+    font-weight: bold;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+.productSactionCards button:hover{
+    background: #0c2e4d;
+    transform: translateY(-2px);
+}
+
+.productSection{
+    margin-top: 6vh;
+    width: 100%;
+    justify-content: center;
+    display: grid;
+    grid-template-columns: 17vw 17vw 17vw 17vw 17vw;
+    grid-column-gap: 1vw;
+    grid-row-gap: 3vh;
+    /* margin: 10vh; */
+}
+
+.cart-summary{
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: min(380px, 92vw);
+    height: 100vh;
+    background: linear-gradient(180deg, #f9fbff 0%, #edf4fb 100%);
+    border: 1px solid #d8e4f0;
+    border-radius: 24px 0 0 24px;
+    padding: 22px;
+    box-shadow: 0 14px 30px rgba(22, 63, 111, 0.12);
+    overflow-y: auto;
+    z-index: 1200;
+    transform: translateX(100%);
+    transition: transform 0.3s ease;
+}
+
+.cart-summary.show{
+    transform: translateX(0);
+}
+
+.cart-overlay{
+    position: fixed;
+    inset: 0;
+    background: rgba(6, 21, 38, 0.45);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    z-index: 1100;
+}
+
+.cart-overlay.show{
+    opacity: 1;
+    visibility: visible;
+}
+
+.cart-summary-label{
+    margin-bottom: 6px;
+    color: #4d6b8b;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.cart-summary-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.cart-summary-header h2{
+    margin: 0;
+    font-size: 28px;
+    color: #0c2e4d;
+}
+
+.cart-summary-text{
+    margin-top: 12px;
+    color: #4d6480;
+    font-size: 14px;
+}
+
+.cart-close-btn{
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 50%;
+    background: #dce8f5;
+    color: #0c2e4d;
+    font-size: 28px;
+    line-height: 1;
+}
+
+.cart-items{
+    margin-top: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    max-height: calc(100vh - 300px);
+    overflow-y: auto;
+}
+
+.empty-cart-message{
+    margin: 0;
+    padding: 16px;
+    border-radius: 16px;
+    background: #ffffff;
+    color: #5b7088;
+    text-align: center;
+}
+
+.cart-item{
+    display: grid;
+    grid-template-columns: 72px minmax(0, 1fr);
+    gap: 12px;
+    align-items: center;
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 12px;
+}
+
+.cart-item img{
+    width: 72px;
+    height: 72px;
+    object-fit: contain;
+    background: #f6f9fc;
+    border-radius: 14px;
+}
+
+.cart-item h3{
+    margin: 0 0 4px;
+    font-size: 15px;
+    line-height: 1.4;
+    color: #0c2e4d;
+}
+
+.cart-item p{
+    margin: 0;
+    font-size: 14px;
+    color: #3e5874;
+}
+
+.cart-item-controls{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.quantity-controls{
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #edf4fb;
+    border-radius: 999px;
+    padding: 4px 10px;
+}
+
+.quantity-btn,
+.remove-item-btn,
+.checkout-btn{
+    border: none;
+    cursor: pointer;
+}
+
+.quantity-btn{
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: #163F6F;
+    color: white;
+    font-size: 18px;
+}
+
+.remove-item-btn{
+    background: transparent;
+    color: #c14141;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.cart-summary-footer{
+    margin-top: 18px;
+    padding-top: 18px;
+    border-top: 1px solid #d6e2ee;
+}
+
+.cart-total-row{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    color: #0c2e4d;
+}
+
+.checkout-btn{
+    width: 100%;
+    min-height: 48px;
+    border-radius: 999px;
+    background: #f7b801;
+    color: #0c2e4d;
+    font-weight: 800;
+}
+/* footer */
+
+.footer1stRow{
+    background: #163F6F;
+    color: white;
+    text-align: center;
+    padding-top: 2vh;
+    padding-bottom: 0.5vh;
+    margin-top: 5vh;
+}
+.footer1stRow h1{
+    font-weight: bold;
+
+}
+.footer1stRow input{
+    /* height: 4vh; */
+    padding: 1vh;
+    padding-left: 2vh;
+    border: none;
+    margin-top: 1vh;
+    margin-bottom: 1vh;
+}
+#footerInput{
+    width: 35vw;
+    border-radius: 20px;
+}
+.footerSearchBtn{
+    background: #000;
+    width: 8vw;
+    color: white;
+    border-radius: 20px;
+}
+.footer1stRow p{
+    font-size: 13px;
+    margin-left: 25vw;
+    margin-right: 25vw;
+}
+
+.footer {
+  background: white;
+  padding: 40px 60px;
+  color: black;
+  width: 100%;
+}
+
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.footer-left {
+  max-width: 35%;
+}
+
+.about {
+  font-size: 14px;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.contact p {
+  font-size: 14px;
+  margin: 8px 0;
+}
+
+.contact i {
+  margin-right: 10px;
+  color: #555;
+}
+
+.social {
+  margin-top: 15px;
+}
+
+.social i {
+  font-size: 16px;
+  margin-right: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.social i:hover {
+  color: #000;
+}
+
+.footer-col {
+  min-width: 180px;
+}
+
+.footer-col h4 {
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+  text-decoration: none;
+  color:  black;
+  font-size: 14px;
+}
+
+.footer-col ul li a:hover {
+  text-decoration: underline;
+}
+
+
+.footer3rdRow {
+    
+    background-color: #051226;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .footer3rdRow p {
+    align-items: center;
+    margin-left: 10vw;
+    margin-right: 10vw;
+  }
+
+  /* hamburger work */
+
+  .hamburger {
+    font-size: 28px;
+    color: white;
+    cursor: pointer;
+    display: none;
+}
+
+/* SIDEBAR */
+.side-menu {
+    position: fixed;
+    top: 0;
+    left: -100%;
+    width: 80%;
+    height: 100%;
+    background: #f5f5f5;
+    z-index: 999;
+    transition: 0.3s;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.side-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.close-btn {
+    cursor: pointer;
+}
+
+.side-menu ul {
+    list-style: none;
+    padding: 0;
+}
+
+.side-menu ul li {
+    padding: 12px 0;
+    border-bottom: 1px solid #ddd;
+    font-size: 16px;
+}
+
+.side-footer {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+body{
+    overflow-x: hidden;
+}
+
+@media (max-width: 1199px){
+    .header1stRow{
+        padding-left: 8vw;
+        padding-right: 8vw;
+        height: auto;
+        padding-top: 12px;
+        padding-bottom: 12px;
+    }
+
+    .header2ndRow{
+        padding-left: 6vw;
+        padding-right: 6vw;
+        gap: 20px;
+        height: auto;
+        flex-wrap: wrap;
+    }
+
+    .header2ndRow .logo img{
+        width: 220px;
+        height: auto;
+    }
+
+    .search-box{
+        width: min(100%, 460px);
+    }
+
+    .extraMaterial{
+        gap: 12px;
+    }
+
+    .extraMaterial svg{
+        width: 32px;
+        height: 32px;
+    }
+
+    .container{
+        margin-right: auto;
+        margin-left: auto;
+        max-width: 100%;
+    }
+
+    .productSection{
+        grid-template-columns: 1fr;
+        gap: 24px;
+        padding: 0 20px;
+        justify-items: center;
+    }
+
+    .productSactionCards{
+        width: min(320px, calc(100vw - 40px));
+        min-height: 40vh;
+    }
+
+    .productSactionCards img{
+        width: 100%;
+        max-width: 260px;
+        height: 20vh;
+    }
+
+    .productSactionCards button{
+        width: 100%;
+    }
+
+    .seeOffers img,
+    .upgradeYourSetup img{
+        width: 100%;
+        height: auto;
+    }
+
+    .footer{
+        padding: 32px 28px;
+        gap: 24px;
+    }
+
+    .footer-left{
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 991px){
+    .header1stRow{
+        display: none;
+    }
+
+    .header2ndRow{
+        justify-content: center;
+        padding: 18px 16px;
+    }
+
+    .search-box{
+        width: 100%;
+        order: 3;
+    }
+
+    .extraMaterial{
+        width: 100%;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .navbar{
+        height: auto;
+        overflow-x: auto;
+        justify-content: flex-start;
+        padding: 12px 14px;
+    }
+
+    .menu{
+        gap: 18px;
+        min-width: max-content;
+        padding-bottom: 4px;
+    }
+
+    .dropdown-menu{
+        width: 180px;
+    }
+
+    .carousel,
+    .carousel img{
+        height: auto;
+    }
+
+    .carousel img{
+        min-height: 260px;
+        object-fit: cover;
+    }
+
+    .seeOffers,
+    .upgradeYourSetup{
+        margin-top: 20px;
+    }
+
+    .productSection{
+        grid-template-columns: 1fr;
+        gap: 18px;
+        padding: 0 16px;
+        justify-items: center;
+    }
+
+    .productSactionCards{
+        width: min(320px, calc(100vw - 32px));
+        margin-left: auto;
+        margin-right: auto;
+        min-height: 40vh;
+    }
+
+    .footer1stRow{
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    #footerInput{
+        width: min(100%, 420px);
+    }
+
+    .footerSearchBtn{
+        width: min(220px, 100%);
+        padding-right: 16px;
+        padding-left: 16px;
+    }
+
+    .footer1stRow p{
+        margin-left: auto;
+        margin-right: auto;
+        max-width: 680px;
+    }
+
+    .footer3rdRow{
+        flex-direction: column;
+        gap: 8px;
+        text-align: center;
+    }
+
+    .footer3rdRow p{
+        margin-left: 0;
+        margin-right: 0;
+    }
+}
+
+@media (max-width: 767px){
+    .header2ndRow .logo img{
+        width: 170px;
+    }
+
+    .search-box{
+        border-radius: 18px;
+    }
+
+    .search-box input{
+        padding: 12px 14px;
+        font-size: 14px;
+    }
+
+    .search-box button{
+        padding: 0 18px;
+    }
+
+    .menu{
+        gap: 14px;
+        font-size: 14px;
+    }
+
+    .menu li{
+        margin-left: 0;
+    }
+
+    .carousel img{
+        min-height: 220px;
+        border-radius: 16px;
+    }
+
+    .productSection{
+        grid-template-columns: 1fr !important;
+        gap: 16px;
+        padding: 0 14px;
+        justify-items: center;
+    }
+
+    .productSactionCards{
+        margin-bottom: 0;
+        padding: 16px 12px 18px;
+        width: min(320px, calc(100vw - 28px));
+        min-height: 40vh;
+    }
+
+    .productSactionCards img{
+        width: 100%;
+        max-width: 260px;
+        height: 20vh;
+    }
+
+    .productSactionCards h1{
+        font-size: 22px;
+        margin-left: 0;
+    }
+
+    .productSactionCards p{
+        margin-left: 0;
+        min-height: auto;
+    }
+
+    .cart-summary{
+        width: 100%;
+        border-radius: 0;
+        padding: 18px 16px;
+    }
+
+    .cart-item{
+        grid-template-columns: 1fr;
+    }
+
+    .cart-item img{
+        width: 100%;
+        height: 180px;
+    }
+
+    .cart-item-controls{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer{
+        padding: 24px 18px;
+        flex-direction: column;
+    }
+
+    .footer-col{
+        min-width: 100%;
+    }
+}
+
+@media (max-width: 480px){
+    .header2ndRow{
+        padding: 14px 12px;
+    }
+
+    .header2ndRow .logo img{
+        width: 140px;
+    }
+
+    .extraMaterial{
+        gap: 14px;
+    }
+
+    .extraMaterial svg{
+        width: 26px;
+        height: 26px;
+    }
+
+    .navbar{
+        padding: 10px 12px;
+    }
+
+    .menu{
+        font-size: 13px;
+        gap: 12px;
+    }
+
+    .dropdown-menu{
+        width: 160px;
+    }
+
+    .carousel img{
+        min-height: 180px;
+    }
+
+    .productSactionCards img{
+        width: 100%;
+        max-width: 240px;
+        height: 19vh;
+    }
+
+    .footer1stRow h1{
+        font-size: 22px;
+    }
+
+    .footer1stRow input,
+    #footerInput,
+    .footerSearchBtn{
+        width: 100%;
+    }
+
+    .footer1stRow p{
+        margin-top: 14px;
+        font-size: 12px;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+    <header id="header">
+        <div class="header1stRow">
+            <p>Welcome to Pc-Centre</p>
+            <div class="extranavbar">
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Policies</a></li>
+                    <li><a href="#">Order Tracking</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="header2ndRow">
+            
+            <span class="logo" class="header2ndRowMaterial"><img src="hd_restoration_result_image.png"
+                    alt="logo">
+                </span>
+            <div class="search-box" class="header2ndRowMaterial">
+                <input type="text" placeholder="What are you looking for?" />
+                <button>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+                        <path fill="currentColor"
+                            d="M6.951 3.181a3.98 3.98 0 0 1 3.98 3.98l-.006.204a3.98 3.98 0 0 1-3.975 3.776l-.205-.006a3.98 3.98 0 0 1 .205-7.954m0 .798a3.181 3.181 0 1 0 0 6.364a3.181 3.181 0 0 0 0-6.364"
+                            clip-rule="evenodd" />
+                        <path fill="currentColor"
+                            d="M6.951 1.192a5.97 5.97 0 0 1 5.97 5.969l-.008.307a5.9 5.9 0 0 1-.659 2.432l1.373 1.371a1.815 1.815 0 0 1-2.566 2.566L9.69 12.466a5.9 5.9 0 0 1-2.74.665l-.307-.008a5.97 5.97 0 0 1 .307-11.93m4.919 9.348a6 6 0 0 1-1.539 1.54l1.244 1.244a1.089 1.089 0 0 0 1.539-1.54zM6.951 1.99a5.172 5.172 0 1 0 .001 10.344A5.172 5.172 0 0 0 6.951 1.99"
+                            clip-rule="evenodd" />
+                    </svg>
+                </button>
+            </div>
+
+            <div class="extraMaterial" class="header2ndRowMaterial">
+                <div class="login">
+                    <a href="login.html" target="_blank">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                            <path fill="currentColor"
+                                d="M11.5 14c4.14 0 7.5 1.57 7.5 3.5V20H4v-2.5c0-1.93 3.36-3.5 7.5-3.5m6.5 3.5c0-1.38-2.91-2.5-6.5-2.5S5 16.12 5 17.5V19h13zM11.5 5A3.5 3.5 0 0 1 15 8.5a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 8 8.5A3.5 3.5 0 0 1 11.5 5m0 1A2.5 2.5 0 0 0 9 8.5a2.5 2.5 0 0 0 2.5 2.5A2.5 2.5 0 0 0 14 8.5A2.5 2.5 0 0 0 11.5 6" />
+                        </svg>
+                    </a>
+
+
+                </div>
+                <div class="like">
+                    <a href="./wishlist.html">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                            <path fill="currentColor"
+                                d="M4.24 12.25a4.2 4.2 0 0 1-1.24-3A4.25 4.25 0 0 1 7.25 5c1.58 0 2.96.86 3.69 2.14h1.12A4.24 4.24 0 0 1 15.75 5A4.25 4.25 0 0 1 20 9.25c0 1.17-.5 2.25-1.24 3L11.5 19.5zm15.22.71C20.41 12 21 10.7 21 9.25A5.25 5.25 0 0 0 15.75 4c-1.75 0-3.3.85-4.25 2.17A5.22 5.22 0 0 0 7.25 4A5.25 5.25 0 0 0 2 9.25c0 1.45.59 2.75 1.54 3.71l7.96 7.96z" />
+                        </svg>
+                    </a>
+                </div>
+                <div class="cart">
+                    <a href="#" id="cartToggle" aria-label="Open shopping cart">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                            <path fill="currentColor"
+                                d="M16 18a2 2 0 0 1 2 2a2 2 0 0 1-2 2a2 2 0 0 1-2-2a2 2 0 0 1 2-2m0 1a1 1 0 0 0-1 1a1 1 0 0 0 1 1a1 1 0 0 0 1-1a1 1 0 0 0-1-1m-9-1a2 2 0 0 1 2 2a2 2 0 0 1-2 2a2 2 0 0 1-2-2a2 2 0 0 1 2-2m0 1a1 1 0 0 0-1 1a1 1 0 0 0 1 1a1 1 0 0 0 1-1a1 1 0 0 0-1-1M18 6H4.27l2.55 6H15c.33 0 .62-.16.8-.4l3-4c.13-.17.2-.38.2-.6a1 1 0 0 0-1-1m-3 7H6.87l-.77 1.56L6 15a1 1 0 0 0 1 1h11v1H7a2 2 0 0 1-2-2a2 2 0 0 1 .25-.97l.72-1.47L2.34 4H1V3h2l.85 2H18a2 2 0 0 1 2 2c0 .5-.17.92-.45 1.26l-2.91 3.89c-.36.51-.96.85-1.64.85" />
+                        </svg>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="header3rdRow">
+
+            <head>
+                <meta charset="UTF-8">
+                <title>Dropdown Menu</title>
+                <link rel="stylesheet" href="style.css">
+            </head>
+
+            <body>
+
+                <nav class="navbar">
+                    <ul class="menu">
+                        <li>Home</li>
+
+                        <li class="dropdown">Products
+                            <ul class="dropdown-menu">
+                                <li>Laptops</li>
+                                <li>Camaras | Drons</li>
+                                <li>Casing</li>
+                                <li>Mptherboards</li>
+                                <li>Keybords</li>
+                                <li>GPU</li>
+                                <li>RAM</li>
+                                <li>Hard Drive</li>
+
+                            </ul>
+                        </li>
+                        <li class="dropdown">Laptops
+                            <ul class="dropdown-menu">
+                                <li>HP Laptops</li>
+                                <li>Lenovo Laptops</li>
+                                <li>Apple Laptops</li>
+                                <li>MSI Laptops</li>
+
+                            </ul>
+                        </li>
+                        <li class="dropdown">GPU
+                            <ul class="dropdown-menu">
+                                <li>AMD</li>
+                                <li>Nvidia</li>
+
+                            </ul>
+                        </li>
+                        <li class="dropdown">Monitors
+                            <ul class="dropdown-menu">
+                                <li>Lenovo</li>
+                                <li>Asus</li>
+                                <li>Acer</li>
+                                <li>MSI</li>
+
+                            </ul>
+                        </li>
+                        <li class="dropdown">Printers
+                            <ul class="dropdown-menu">
+                                <li>Ink Tank Printers</li>
+
+                            </ul>
+                        </li>
+                        <li class="dropdown">HDD
+                            <ul class="dropdown-menu">
+                                <li>Desktop SATA Hard Drive</li>
+                                <li>Enterprice Hard Drive</li>
+                                <li>External Hard Drive</li>
+                                <li>NAS Hard Drive</li>
+
+                            </ul>
+                        </li>
+                        <li class="dropdown">SSD
+                            <ul class="dropdown-menu">
+                                <li>ADATA SSD</li>
+                                <li>Kingston SSD</li>
+                                <li>Lexer SSD</li>
+                                <li>Samsung SSD</li>
+
+                            </ul>
+                        </li>
+                        <li class="dropdown">RAM
+                            <ul class="dropdown-menu">
+                                <li>Desktop - DDR4</li>
+                                <li>Desktop - DDR5</li>
+                                <li>Laptop - DDR4</li>
+                                <li>Desktop - DDR5</li>
+
+                            </ul>
+                        </li>
+                        <li class="dropdown">PSU
+                            <ul class="dropdown-menu">
+                                <li>Asus</li>
+                                <li>MSI</li>
+
+                            </ul>
+                        </li>
+                    </ul>
+                </nav>
+        </div>
+    </header>
+    <main>
+        <section>
+            <div class="container text-center mt-5">
+                <div class="row">
+                    <div class="col-lg-10 col-sm-10">
+                        <div id="carouselExampleIndicators" class="carousel slide">
+                            <div class="carousel-indicators">
+                                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
+                                    class="active" aria-current="true" aria-label="Slide 1"></button>
+                                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                                    aria-label="Slide 2"></button>
+                                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                                    aria-label="Slide 3"></button>
+                            </div>
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <a href="ll.html">
+                                        <img src="ChatGPT Image Mar 30, 2026, 08_54_46 PM.png" class="d-block w-100"
+                                            alt="...">
+                                    </a>
+                                </div>
+                                <div class="carousel-item">
+                                    <a href="">
+                                        <img src="sony-87161-241225064842_w_1600_h_853.avif" class="d-block w-100"
+                                            alt="...">
+                                    </a>
+                                </div>
+                                <div class="carousel-item">
+                                    <div class="thirdcorosel">
+                                        <a href="ll.html">
+                                            <img src="2ndcorosel.jpeg" class="d-block w-100" alt="...">
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button"
+                                data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Previous</span>
+                            </button>
+                            <button class="carousel-control-next" type="button"
+                                data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Next</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-sm-2">
+                        <div class="seeOffers">
+                            <div class="seeOfferCard">
+                                <a href="#">
+                                    <img src="seeoffer.png" alt="">
+                                </a>
+                            </div>
+                        </div>
+                        <div class="upgradeYourSetup">
+                            <img src="upgrade your setup.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </section>
+        <hr>
+        <section>
+            <h1 class="container" style="margin-top: 6vh ;">Feature Products</h1>
+            <div class="productSection">
+                <div class="productSactionCards">
+                    <img src="czone-20260309090818-87161-2557737-090326091701763.webp" alt="">
+                    <p><a href="./Asuslaptop.html">Asus ExpertBook B1503CVA-I58512B0D Laptop Intel Core 5"...</a></p>
+                    <h1>Rs. 160,000</h1>
+                    <div class="productCardBtn">
+                        <button class="text-center add-to-cart-btn" type="button">Add To Cart</button>
+                    </div>
+                </div>
+
+                <div class="productSactionCards">
+                    <img src="czone-20260325092459-87161-0-250326092511792.webp" alt="">
+                    <p><a href="./Hydroshift.html">Lian Li HydroShift II LCD-C 360CL Wireless Liquid Cooler 2.1"...</a></p>
+                    <h1>Rs. 6,00,000</h1>
+                    <div class="productCardBtn">
+                        <button class="text-center add-to-cart-btn" type="button">Add To Cart</button>
+                    </div>
+                </div>
+
+                <div class="productSactionCards">
+                    <img src="czone-20260205090330-87161-0-050226090344394.webp" alt="">
+                    <p><a href="./Cooler.html">Lian Li Hydroshift II 360 CL RGB Liquid CPU Cooler 360mm AIO"...</a></p>
+                    <h1>Rs. 49,000</h1>
+                    <div class="productCardBtn">
+                        <button class="text-center add-to-cart-btn" type="button">Add To Cart</button>
+                    </div>
+                </div>
+
+                <div class="productSactionCards">
+                    <img src="./Images/Conferencingsystem.webp" alt="">
+                    <p><a href="./conferencingSystem.html">Logitech GROUP Video Conferencing System 960-001057"...</a></p>
+                    <h1>Rs. 194,990</h1>
+                    <div class="productCardBtn">
+                        <button class="text-center add-to-cart-btn" type="button">Add To Cart</button>
+                    </div>
+                </div>
+
+                <div class="productSactionCards">
+                    <img src="czone-20260131070756-87161-0-310126070813579.webp" alt="">
+                    <p><a href="./gamingLaptop.html"> Acer Nitro V 15 ANV15-52-57BB Gaming Laptop, 13th Gen"...</a></p>
+                    <h1>Rs. 2,50,000</h1>
+                    <div class="productCardBtn">
+                        <button class="text-center add-to-cart-btn" type="button">Add To Cart</button>
+                    </div>
+                </div>
+                <div class="productSactionCards">
+                    <img src="czone-20260105080941-87161-0-050126080955081.webp" alt="">
+                    <p><a href="./LexarRAM.html">Lexar ARES Gen2 RGB DDR5 RAM, 32GB 2x16GB, 8000MT/s"...</a></p>
+                    <h1>Rs. 138,900</h1>
+                    <div class="productCardBtn">
+                        <button class="text-center add-to-cart-btn" type="button">Add To Cart</button>
+                    </div>
+                </div>
+
+                <div class="productSactionCards">
+                    <img src="czone-20260126101216-87161-0-260126101220512.webp" alt="">
+                    <p><a href="./HPdesktop.html">HP Pro Tower 280 G9 PCI Desktop PC Tower, Intel Core i5-13500"...</a></p>
+                    <h1>Rs. 138,000</h1>
+                    <div class="productCardBtn">
+                        <button class="text-center add-to-cart-btn" type="button">Add To Cart</button>
+                    </div>
+                </div>
+
+                <div class="productSactionCards">
+                    <img src="czone.com.pk-9-1540-20040-181225093808-87161-2508861-231225041539 (1).webp" alt="">
+                    <p><a href="./desktopNAS.html">QNAP TS-233-US Desktop NAS, ARM Cortex-A55"...</a></p>
+                    <h1>Rs. 72,500</h1>
+                    <div class="productCardBtn">
+                        <button class="text-center add-to-cart-btn" type="button">Add To Cart</button>
+                    </div>
+                </div>
+
+                <div class="productSactionCards">
+                    <img src="czone-20260315072158-87161-0-150326072216097.webp" alt="">
+                    <p><a href="./Macbook.html">Apple MacBook Air 13 Inch Laptop Apple M5 10-Core 16GB RAM"...</a></p>
+                    <h1>Rs. 419,900</h1>
+                    <div class="productCardBtn">
+                        <button class="text-center add-to-cart-btn" type="button">Add To Cart</button>
+                    </div>
+                </div>
+
+                <div class="productSactionCards">
+                    <img src="czone-20260309085856-87161-2557719-090326085855148.webp" alt="">
+                    <p><a href="./Asusexpertbook.html">Asus ExpertBook P1503CVA-i5H16512G0D"...</a></p>
+                    <h1>Rs. 175,990</h1>
+                    <div class="productCardBtn">
+                        <button class="text-center add-to-cart-btn" type="button">Add To Cart</button>
+                    </div>
+                </div>
+                <div class="productSactionCards">
+                    <img src="./Images/samsung wireless buds.webp" alt="">
+                    <p><a href="./samsungbuds.html">Samsung Galaxy Buds3 True Wireless Bluetooth Earbuds"...</a></p>
+                    <h1>Rs. 26,000</h1>
+                    <div class="productCardBtn">
+                        <button class="text-center add-to-cart-btn" type="button">Add To Cart</button>
+                    </div>
+                </div>
+
+                <div class="productSactionCards">
+                    <img src="./Images/Xiaomi smart watch.webp" alt="">
+                    <p><a href="./xiaomi.html">Xiaomi Mi Smart Band 10 Global Version, 1.72 Inch AMOLED"...</a></p>
+                    <h1>Rs. 12,000</h1>
+                    <div class="productCardBtn">
+                        <button class="text-center add-to-cart-btn" type="button">Add To Cart</button>
+                    </div>
+                </div>
+
+                <div class="productSactionCards">
+                    <img src="./Images/Anker-SoundCore-inner1.webp" alt="">
+                    <p><a href="./Ankerbuds.html">Anker SoundCore R50i True Wireless Earbuds, White A3949H22"...</a></p>
+                    <h1>Rs. 5,000</h1>
+                    <div class="productCardBtn">
+                        <button class="text-center add-to-cart-btn" type="button">Add To Cart</button>
+                    </div>
+                </div>
+
+                <div class="productSactionCards">
+                    <img src="./Images/anker-powerbank.webp" alt="">
+                    <p><a href="./ankerPowerbank.html">Anker ZOLO Powerbank 10000mAh 35W Built-In Dual"...</a></p>
+                    <h1>Rs. 11,200</h1>
+                    <div class="productCardBtn">
+                        <button class="text-center add-to-cart-btn" type="button">Add To Cart</button>
+                    </div>
+                </div>
+
+                <div class="productSactionCards">
+                    <img src="./Images/pink headset inner 1.webp" alt="">
+                    <p><a href="./wirelessHeadphones.html">Sony WH-CH720N Noise Canceling Wireless"...</a></p>
+                    <h1>Rs. 27,500</h1>
+                    <div class="productCardBtn">
+                        <button class="text-center add-to-cart-btn" type="button">Add To Cart</button>
+                    </div>
+                </div>
+                <div class="productSactionCards">
+                    <img src="./Images/Zotac gaming.webp" alt="">
+                    <p><a href="./ZotacGaming.html">ZOTAC GAMING GeForce RTX 5070 Twin Edge Video"...</a></p>
+                    <h1>Rs. 219,990</h1>
+                    <div class="productCardBtn">
+                        <button class="text-center add-to-cart-btn" type="button">Add To Cart</button>
+                    </div>
+                </div>
+
+                <div class="productSactionCards">
+                    <img src="./Images/PNY Dual graphic card.webp" alt="">
+                    <p><a href="./PNYgraphicCard.html">PNY NVIDIA GeForce RTX 5060 8GB OC Dual Fan Graphics"...</a></p>
+                    <h1>Rs. 116,500</h1>
+                    <div class="productCardBtn">
+                        <button class="text-center add-to-cart-btn" type="button">Add To Cart</button>
+                    </div>
+                </div>
+
+                <div class="productSactionCards">
+                    <img src="./Images/gaming mouse.webp" alt="">
+                    <p><a href="./GamingMouse.html">ATTACK SHARK X8 SE Wireless Gaming Mouse, 55g Ultra"...</a></p>
+                    <h1>Rs. 5,600</h1>
+                    <div class="productCardBtn">
+                        <button class="text-center add-to-cart-btn" type="button">Add To Cart</button>
+                    </div>
+                </div>
+
+                <div class="productSactionCards">
+                    <img src="./Images/headset.webp" alt="">
+                    <p><a href="./Headset.html">A4Tech HU-50 ComfortFit Stereo USB Headset, Single"...</a></p>
+                    <h1>Rs. 3,070</h1>
+                    <div class="productCardBtn">
+                        <button class="text-center add-to-cart-btn" type="button">Add To Cart</button>
+                    </div>
+                </div>
+
+                <div class="productSactionCards">
+                    <img src="./Images/projector gaming.webp" alt="">
+                    <p><a href="./Projector.html">ViewSonic PX749-4K 4,000 ANSI Lumens 4K Home Projector"...</a></p>
+                    <h1>Rs. 429,990</h1>
+                    <div class="productCardBtn">
+                        <button class="text-center add-to-cart-btn" type="button">Add To Cart</button>
+                    </div>
+                </div>
+                <div class="productSactionCards">
+                    <img src="./Images/keyboard gaming neon.webp" alt="">
+                    <p><a href="./Neongamingkeyboard.html">Bloody B230N Neon Gaming Keyboard, 1000Hz Report Rate"...</a></p>
+                    <h1>Rs. 4,090</h1>
+                    <div class="productCardBtn">
+                        <button class="text-center add-to-cart-btn" type="button">Add To Cart</button>
+                    </div>
+                </div>
+
+                <div class="productSactionCards">
+                    <img src="./Images/apple-magic-keyboard.webp" alt="">
+                    <p><a href="./appleMagickeyboard.html">Apple Magic Keyboard for 11" iPad Pro (English) MXQT2"...</a></p>
+                    <h1>Rs. 77,990</h1>
+                    <div class="productCardBtn">
+                        <button class="text-center add-to-cart-btn" type="button">Add To Cart</button>
+                    </div>
+                </div>
+
+                <div class="productSactionCards">
+                    <img src="./Images/lenovo monitor.webp" alt="">
+                    <p><a href="./Lenovomonitor.html">Lenovo L22-4e 21.5 Inch IPS FHD Monitor, 100Hz, 99% sRGB"...</a></p>
+                    <h1>Rs. 29,480</h1>
+                    <div class="productCardBtn">
+                        <button class="text-center add-to-cart-btn" type="button">Add To Cart</button>
+                    </div>
+                </div>
+
+                <div class="productSactionCards">
+                    <img src="./Images/hiksemi ssd.webp" alt="">
+                    <p><a href="./hikSemi-SSD.html">HikSemi WAVE 256GB SATA 3.0 SSD | 460 MB/s ~ 510 MB/s"...</a></p>
+                    <h1>Rs. 10,500</h1>
+                    <div class="productCardBtn">
+                        <button class="text-center add-to-cart-btn" type="button">Add To Cart</button>
+                    </div>
+                </div>
+
+                <div class="productSactionCards">
+                    <img src="./Images/JBL-Bluetooth-speaker.webp" alt="">
+                    <p><a href="./bluetoothspeaker.html">JBL Flip 7 Portable Bluetooth Speaker Blue JBLFLIP7BLU, AI"...</a></p>
+                    <h1>Rs. 36,000</h1>
+                    <div class="productCardBtn">
+                        <button class="text-center add-to-cart-btn" type="button">Add To Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-summary" id="cartSummary">
+        <div class="cart-summary-header">
+            <div>
+                <p class="cart-summary-label">Shopping Cart</p>
+                <h2>Your selected items</h2>
+            </div>
+            <button type="button" class="cart-close-btn" id="cartCloseBtn">×</button>
+        </div>
+        <p class="cart-summary-text">Items added from the product section will appear here.</p>
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart-message">Your cart is empty.</p>
+        </div>
+        <div class="cart-summary-footer">
+            <div class="cart-total-row">
+                <span>Total Items</span>
+                <strong id="cartItemsCount">0</strong>
+            </div>
+            <div class="cart-total-row">
+                <span>Total Price</span>
+                <strong id="cartTotal">Rs. 0</strong>
+            </div>
+            <button type="button" class="checkout-btn">Proceed to Checkout</button>
+        </div>
+    </aside>
+    <footer>
+        <div class="footer1stRow">
+            <h1>Subscribe to our newsletter</h1>
+            <span><input type="text" placeholder="Enter your email here..." id="footerInput"></span>
+            <span><input type="button" value="Subscribe" class="footerSearchBtn"></span>
+            <p>Your personal data will be used to support your experience throughout this website, to manage access to
+                your account, and for other purposes described in our privacy policy.</p>
+        </div>
+        <div class=" footer">
+
+            <!-- Left Section -->
+            <div class="footer-left">
+                <p class="about">
+                    Welcome to PC Center. Online computer store in Pakistan. Buy Dell, Lenovo, HP,
+                    Acer laptops at the best prices in Pakistan.
+                </p>
+
+                <div class="contact">
+                    <p><i class="fa fa-map-marker-alt"></i> FL 4/20, Main Rashid Minhas Road, Gulshan-e-Iqbal Block-5,
+                        Karachi, Pakistan.</p>
+                    <p><i class="fa fa-phone"></i> +922134817355 | +922134155030 | +922134960583</p>
+                    <p><i class="fa fa-envelope"></i> info@czone.com.pk</p>
+                </div>
+
+                <div class="social">
+                    <i class="fab fa-facebook-f"></i>
+                    <i class="fab fa-x-twitter"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-youtube"></i>
+                    <i class="fab fa-whatsapp"></i>
+                    <i class="fab fa-tiktok"></i>
+                </div>
+            </div>
+
+            <!-- Products -->
+            <div class="footer-col">
+                <h4>Products</h4>
+                <ul>
+                    <li><a href="#">Laptops</a></li>
+                    <li><a href="#">Desktop Computers</a></li>
+                    <li><a href="#">Gaming Consoles</a></li>
+                    <li><a href="#">Graphic Cards</a></li>
+                    <li><a href="#">Hard Drives</a></li>
+                    <li><a href="#">LCD/LED Monitors</a></li>
+                </ul>
+            </div>
+
+            <!-- Account -->
+            <div class="footer-col">
+                <h4>Account</h4>
+                <ul>
+                    <li><a href="#">Sign Up</a></li>
+                    <li><a href="#">My Account</a></li>
+                    <li><a href="#">Shopping Cart</a></li>
+                    <li><a href="#">Order History</a></li>
+                </ul>
+            </div>
+
+            <!-- Corporate -->
+            <div class="footer-col">
+                <h4>Corporate</h4>
+                <ul>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Return & Exchange</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+
+        </div>
+        <div class="footer3rdRow">
+            <p>© 2026 Computer Zone. All Rights Reserved</p>
+            <p>Powered by Webx Ecommerce ®</p>
+        </div>
+    </footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+        
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const STORAGE_KEY = "pc-centre-cart";
+
+            const parsePrice = (priceText = "") => {
+                const numericValue = priceText.replace(/[^\d]/g, "");
+                return Number.parseInt(numericValue || "0", 10);
+            };
+
+            const formatPrice = (price) => `Rs. ${price.toLocaleString("en-PK")}`;
+
+            const slugify = (value) =>
+                value
+                    .toLowerCase()
+                    .trim()
+                    .replace(/[^a-z0-9]+/g, "-")
+                    .replace(/^-+|-+$/g, "");
+
+            const loadCart = () => {
+                try {
+                    const savedCart = localStorage.getItem(STORAGE_KEY);
+                    return savedCart ? JSON.parse(savedCart) : [];
+                } catch {
+                    return [];
+                }
+            };
+
+            const saveCart = (cart) => {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(cart));
+            };
+
+            const cart = loadCart();
+
+            const cartAnchor = document.querySelector(".cart a");
+            if (cartAnchor && !document.getElementById("cartCount")) {
+                cartAnchor.insertAdjacentHTML(
+                    "beforeend",
+                    '<span class="cart-count" id="cartCount">0</span>'
+                );
+            }
+
+            if (cartAnchor) {
+                cartAnchor.setAttribute("href", "#");
+            }
+
+            const overlay = document.getElementById("cartOverlay");
+            const summary = document.getElementById("cartSummary");
+            const itemsContainer = document.getElementById("cartItems");
+            const countElement = document.getElementById("cartCount");
+            const itemsCountElement = document.getElementById("cartItemsCount");
+            const totalElement = document.getElementById("cartTotal");
+            const closeButton = document.getElementById("cartCloseBtn");
+
+            const openCart = () => {
+                summary.classList.add("show");
+                overlay.classList.add("show");
+                document.body.style.overflow = "hidden";
+            };
+
+            const closeCart = () => {
+                summary.classList.remove("show");
+                overlay.classList.remove("show");
+                document.body.style.overflow = "";
+            };
+
+            const updateSummary = () => {
+                const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+                const totalPrice = cart.reduce(
+                    (sum, item) => sum + item.price * item.quantity,
+                    0
+                );
+
+                if (countElement) countElement.textContent = totalItems;
+                if (itemsCountElement) itemsCountElement.textContent = totalItems;
+                if (totalElement) totalElement.textContent = formatPrice(totalPrice);
+            };
+
+            const renderCart = () => {
+                if (!cart.length) {
+                    itemsContainer.innerHTML =
+                        '<p class="empty-cart-message">Your cart is empty.</p>';
+                    updateSummary();
+                    saveCart(cart);
+                    return;
+                }
+
+                itemsContainer.innerHTML = cart
+                    .map(
+                        (item) => `
+          <article class="cart-item">
+            <img src="${item.image}" alt="${item.name}">
+            <div>
+              <h3>${item.name}</h3>
+              <p>${formatPrice(item.price)}</p>
+              <div class="cart-item-controls">
+                <div class="quantity-controls">
+                  <button type="button" class="quantity-btn" data-action="decrease" data-id="${item.id}">-</button>
+                  <span>${item.quantity}</span>
+                  <button type="button" class="quantity-btn" data-action="increase" data-id="${item.id}">+</button>
+                </div>
+                <button type="button" class="remove-item-btn" data-action="remove" data-id="${item.id}">Remove</button>
+              </div>
+            </div>
+          </article>
+        `
+                    )
+                    .join("");
+
+                updateSummary();
+                saveCart(cart);
+            };
+
+            const addToCart = (product, quantity = 1) => {
+                const normalizedQuantity = Math.max(1, Number.parseInt(quantity, 10) || 1);
+                const existingProduct = cart.find((item) => item.id === product.id);
+
+                if (existingProduct) {
+                    existingProduct.quantity += normalizedQuantity;
+                } else {
+                    cart.push({ ...product, quantity: normalizedQuantity });
+                }
+
+                renderCart();
+                openCart();
+            };
+
+            const getListingProductData = (card) => {
+                const image = card.querySelector("img")?.getAttribute("src") || "";
+                const name =
+                    card.querySelector("p a")?.textContent.trim() ||
+                    card.querySelector("p")?.textContent.trim() ||
+                    "Product";
+                const priceText = card.querySelector("h1")?.textContent.trim() || "Rs. 0";
+
+                return {
+                    id: slugify(name),
+                    image,
+                    name,
+                    price: parsePrice(priceText),
+                };
+            };
+
+            document.querySelectorAll(".productSactionCards").forEach((card) => {
+                const addButton = card.querySelector(".add-to-cart-btn");
+                if (!addButton) {
+                    return;
+                }
+
+                addButton.addEventListener("click", () => {
+                    addToCart(getListingProductData(card), 1);
+                    addButton.textContent = "Added";
+                    setTimeout(() => {
+                        addButton.textContent = "Add To Cart";
+                    }, 900);
+                });
+            });
+
+            itemsContainer.addEventListener("click", (event) => {
+                const button = event.target.closest("button");
+                if (!button) {
+                    return;
+                }
+
+                const itemId = button.dataset.id;
+                const action = button.dataset.action;
+                const item = cart.find((product) => product.id === itemId);
+
+                if (!item) {
+                    return;
+                }
+
+                if (action === "increase") item.quantity += 1;
+                if (action === "decrease") item.quantity -= 1;
+
+                if (action === "remove" || item.quantity <= 0) {
+                    const itemIndex = cart.findIndex((product) => product.id === itemId);
+                    cart.splice(itemIndex, 1);
+                }
+
+                renderCart();
+            });
+
+            cartAnchor?.addEventListener("click", (event) => {
+                event.preventDefault();
+                if (summary.classList.contains("show")) {
+                    closeCart();
+                    return;
+                }
+                openCart();
+            });
+
+            closeButton?.addEventListener("click", closeCart);
+            overlay?.addEventListener("click", closeCart);
+
+            document.addEventListener("keydown", (event) => {
+                if (event.key === "Escape") {
+                    closeCart();
+                }
+            });
+
+            renderCart();
+        });
+    </script>
+</body>
+

@@ -1,0 +1,294 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+body {
+  background: #f5f6f8;
+}
+
+.container {
+  display: flex;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.left { flex: 2; }
+
+.right {
+  flex: 1;
+  position: sticky;
+  top: 20px;
+  height: fit-content;
+}
+
+/* Card container */
+.card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+input, select, textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+.row > * { flex: 1; }
+
+.checkbox {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+/* Shipping */
+.shipping-box {
+  border: 1px solid #ddd;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 8px;
+}
+
+/* Payment */
+/* Payment card */
+.payment-option {
+  border: 1px solid #dcdcdc;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 15px;
+  justify-content: space-between;
+}
+
+/* Header (radio + title) */
+.payment-header {
+  display: flex;
+  align-items: center;              /* vertical center */
+  justify-content: space-between;   /* left + right */
+  padding: 14px 18px;
+  background: #f2f2f2;
+}
+
+/* Text perfectly aligned */
+.payment-header strong {
+  font-size: 16px;
+  line-height: 1;       /* IMPORTANT: extra height hata deta hai */
+  margin: 0;
+}
+
+/* Right side wrapper */
+.payment-header .right {
+  display: flex;
+  align-items: center;
+}
+
+/* Radio fix */
+.payment-header input[type="radio"] {
+  margin: 0;            /* default browser margin remove */
+  width: 18px;
+  height: 18px;
+  accent-color: #000;
+  display: block;       /* inline gap fix */
+}
+
+/* Textarea */
+textarea {
+  width: 100%;
+  min-height: 100px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  padding: 10px;
+  font-size: 14px;
+  resize: none;
+}
+
+/* Optional hover effect */
+.payment-option:hover {
+  border-color: #bbb;
+}
+
+/* Card spacing */
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 22px;          /* thodi zyada breathing space */
+}
+
+/* Payment heading spacing */
+.card h2 {
+  margin-bottom: 20px;    /* heading aur box ke darmiyan gap */
+  margin-top: 5px;
+  font-size: 22px;
+}
+
+/* Payment body (Faysal bank section) */
+.payment-body {
+  padding: 16px 18px;
+  background: #fafafa;
+  border-top: 1px solid #e5e5e5;
+  color: #444;
+  line-height: 1.7;       /* readable spacing */
+  font-size: 15px;
+}
+
+/* Bank name thora highlight */
+.payment-body strong {
+  display: block;
+  font-size: 16px;
+  margin-bottom: 5px;
+  color: #000;
+}
+
+/* Products */
+.product {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.product img {
+  width: 60px;
+}
+
+.badge {
+  background: #333;
+  color: #fff;
+  border-radius: 50%;
+  padding: 5px 8px;
+  font-size: 12px;
+}
+
+/* Summary */
+.summary-item {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.total {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* Promo */
+.promo {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.promo input { flex: 1; }
+
+/* Button */
+.btn {
+  width: 100%;
+  padding: 15px;
+  background: #1e3a5f;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  margin-top: 20px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .container { flex-direction: column; }
+  .right { position: static; }
+}
+
+/* Checkout summary products */
+#products {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.product {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+}
+
+.product img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.product .badge {
+    background: #ff4d4d;
+    color: white;
+    border-radius: 50%;
+    padding: 5px 10px;
+    font-size: 0.9rem;
+}
+
+.product div {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.product div div {
+    font-weight: bold;
+    margin-bottom: 3px;
+}
+
+.product div small {
+    color: #555;
+}
+
+.product button {
+    background: red;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.summary-item {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    font-weight: 500;
+}
+
+.summary-item.total {
+    font-weight: bold;
+    font-size: 1.2rem;
+    border-top: 1px solid #ccc;
+    padding-top: 10px;
+}
+
+.right .card {
+    max-width: 400px;
+}
+
+@media screen and (max-width: 768px){
+    .container {
+        flex-direction: column;
+    }
+    .right {
+        position: relative;
+        top: auto;
+    }
+}
